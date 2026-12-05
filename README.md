@@ -1,5 +1,7 @@
 # AER-1 Verify (GitHub Action)
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 Zambo is the verifiable work layer for AI. AER-1 is its receipt standard:
 an Internet-Draft ([draft-zambo-aer1-26](https://datatracker.ietf.org/doc/draft-zambo-aer1/26/))
 that defines a verifiable receipt for every AI agent tool call. A receipt
