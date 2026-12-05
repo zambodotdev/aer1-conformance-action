@@ -55,7 +55,7 @@ Run against a corpus tree you already vendored instead of downloading:
 | Input | Required | Default | Meaning |
 | --- | --- | --- | --- |
 | `receipt_id` | no | empty | AER-1 receipt id to verify (hosted check plus offline re-check). |
-| `corpus_url` | no | `https://zambo.dev/aer-1/corpus.json` | Corpus manifest to download and run. |
+| `corpus_url` | no | `https://zambo.dev/aer1/corpus.json` | Corpus manifest to download and run. |
 | `vectors_path` | no | empty | Local corpus tree to run instead of downloading. |
 | `aer1_verify_version` | no | `0.2.19` | Version of the aer1-verify PyPI package to install. |
 
@@ -74,13 +74,13 @@ Link the standard itself:
 
 ```markdown
 [![Verify a receipt](https://img.shields.io/badge/AER--1-verify%20a%20receipt-blue)](https://zambo.dev/verify/)
-[![AER-1 conformance corpus](https://img.shields.io/badge/AER--1-conformance%20corpus-brightgreen)](https://zambo.dev/aer-1/corpus.json)
+[![AER-1 conformance corpus](https://img.shields.io/badge/AER--1-conformance%20corpus-brightgreen)](https://zambo.dev/aer1/corpus.json)
 ```
 
 Rendered:
 
 [![Verify a receipt](https://img.shields.io/badge/AER--1-verify%20a%20receipt-blue)](https://zambo.dev/verify/)
-[![AER-1 conformance corpus](https://img.shields.io/badge/AER--1-conformance%20corpus-brightgreen)](https://zambo.dev/aer-1/corpus.json)
+[![AER-1 conformance corpus](https://img.shields.io/badge/AER--1-conformance%20corpus-brightgreen)](https://zambo.dev/aer1/corpus.json)
 
 ## What this proves
 
@@ -107,7 +107,7 @@ executes that was not pinned by the manifest first.
 ## Links
 
 - Standard: [draft-zambo-aer1-26](https://datatracker.ietf.org/doc/draft-zambo-aer1/26/)
-- Corpus manifest: https://zambo.dev/aer-1/corpus.json
+- Corpus manifest: https://zambo.dev/aer1/corpus.json
 - Verify a receipt by hand: https://zambo.dev/verify/
 - Zambo: https://zambo.dev
 
